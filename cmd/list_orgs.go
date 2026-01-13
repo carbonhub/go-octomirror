@@ -69,7 +69,7 @@ func runListOrgs(cmd *cobra.Command, args []string) {
 	ctx := context.Background()
 
 	// List all organizations accessible by the installation
-	orgs, err := client.ListAppInstallableOrganizations(ctx, config.EnterpriseName)
+	orgs, err := client.ListEnterpriseOrganizations(ctx, config.EnterpriseName)
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error listing organizations: %v\n", err)
 		os.Exit(1)
