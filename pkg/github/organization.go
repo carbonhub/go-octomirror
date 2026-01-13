@@ -10,7 +10,7 @@ import (
 // ListAppInstallableOrganizations lists all organizations that the GitHub App installation
 // has access to in the specified enterprise.
 // It automatically handles pagination to retrieve all organizations.
-func (c *Client) ListAppInstallableOrganizations(ctx context.Context, enterpriseName string) ([]string, error) {
+func (c *Client) ListEnterpriseOrganizations(ctx context.Context, enterpriseName string) ([]string, error) {
 	var allOrgs []string
 
 	opts := &gogithub.ListOptions{
